@@ -228,3 +228,5 @@ Unit [amazon-search.service](backend/amazon-search.service) menggunakan `Environ
 [5] The Go Authors, “The Go Programming Language Specification,” 2026. [Online]. Available: [https://go.dev/ref/spec](https://go.dev/ref/spec)
 
 [6] Meta Platforms, Inc., “React Learn,” 2026. [Online]. Available: [https://react.dev/learn](https://react.dev/learn)
+
+[7] ThemeWagon, “Mantis Vue: Vue3 TypeScript Admin Dashboard,” 2026. [Online]. Available: [https://mantisdashboard.com/vue/](https://mantisdashboard.com/vue/)
