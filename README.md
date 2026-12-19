@@ -67,14 +67,15 @@ amazon-binary-search-aka/
    - **Path Lokal**: Pilih tab **Path Lokal** → masukkan path lengkap file CSV di komputer Anda.
    - *(Tip RAM)*: Anda dapat mengatur batas baris (`maxRows`), misalnya `100000` untuk uji cepat atau `0` untuk memuat seluruh ~1,4 juta baris.
 
-Jika `amazon_products.csv` belum ada di `data/`, aplikasi otomatis memuat **25.000 data simulasi** dengan skema kolom identik (`asin,title,imgUrl,productURL,stars,reviews,price,listPrice,category_id,isBestSeller,boughtInLastMonth`) sehingga langsung bisa dijalankan.
+Jika `amazon_products.csv` belum ada di `data/`, aplikasi akan meminta pengguna untuk memuat 'amazon_products.csv' (`asin,title,imgUrl,productURL,stars,reviews,price,listPrice,category_id,isBestSeller,boughtInLastMonth`) sehingga langsung bisa dijalankan.
 
 ---
 
 ## Cara Build & Menjalankan (Microsoft Visual Studio / VS Code)
 
 ### Opsi 1: Microsoft Visual Studio (Open Folder)
-1. Buka **Microsoft Visual Studio** → **Open a local folder** → pilih folder `amazon-binary-search-aka`.
+1. Buka **Microsoft Visual Studio** → **Open a local folder** → pilih folder `Kelompok-Debugging-AKA
+`.
 2. Buka **Developer PowerShell / Developer Command Prompt** di dalam Visual Studio (`View` → `Terminal`).
 3. Jalankan:
    ```cmd
