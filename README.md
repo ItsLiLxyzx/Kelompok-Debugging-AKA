@@ -1,4 +1,4 @@
-# Amazon Product Binary Search — Kelompok Debugging
+# Amazon Product Binary Search Kelompok Debugging
 
 **Frontend:** https://tugas.next-digital.my.id/
 
