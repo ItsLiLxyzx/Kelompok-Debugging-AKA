@@ -1467,52 +1467,6 @@ section.reveal.is-visible {
   font: inherit;
 }
 
-.reference-card {
-  margin-top: 0;
-}
-
-.reference-list {
-  padding: 4px 18px 16px;
-}
-
-.reference-list div {
-  display: grid;
-  grid-template-columns: 38px 1fr;
-  gap: 8px;
-  padding: 9px 0;
-  border-bottom: 1px solid var(--border);
-  color: var(--text-secondary);
-  font-size: 0.78rem;
-  line-height: 1.55;
-}
-
-.reference-list div:last-child {
-  border-bottom: none;
-}
-
-.reference-list span {
-  color: #4680ff;
-  font-family: 'JetBrains Mono', monospace;
-  font-weight: 700;
-}
-
-.reference-list p {
-  margin: 0;
-  overflow-wrap: anywhere;
-}
-
-.reference-list a {
-  color: var(--brand);
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
-
-.reference-list a:hover {
-  color: var(--brand-hover);
-  text-decoration-thickness: 2px;
-}
 
 .trace-row-enter {
   animation: fadeInFast 0.32s ease-out both;

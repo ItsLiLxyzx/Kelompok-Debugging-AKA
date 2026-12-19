@@ -815,22 +815,6 @@ export default function BenchmarkSection({ totalProducts }) {
           <pre><code>{codeMode === 'iterative' ? ITERATIVE_CODE : RECURSIVE_CODE}</code></pre>
         </div>
       </div>
-      <div className="card reference-card">
-        <div className="card-header">
-          <div className="card-title-group">
-            <h2>Referensi</h2>
-            <p>Daftar pustaka utama yang digunakan dalam laporan.</p>
-          </div>
-        </div>
-        <div className="reference-list">
-          <div><span>[1]</span><p>E. Demaine, J. Ku, and J. Solomon, <a href="https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/" target="_blank" rel="noreferrer">“Introduction to Algorithms,”</a> MIT OpenCourseWare, 2020. [Online]. Available.</p></div>
-          <div><span>[2]</span><p>Wikipedia contributors, <a href="https://en.wikipedia.org/wiki/Binary_search" target="_blank" rel="noreferrer">“Binary search,”</a> Wikipedia, The Free Encyclopedia. [Online]. Available.</p></div>
-          <div><span>[3]</span><p>Wikipedia contributors, <a href="https://en.wikipedia.org/wiki/Merge_sort" target="_blank" rel="noreferrer">“Merge sort,”</a> Wikipedia, The Free Encyclopedia. [Online]. Available.</p></div>
-          <div><span>[4]</span><p>A. Asaniczka, <a href="https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products" target="_blank" rel="noreferrer">“Amazon Products Dataset 2023,”</a> Kaggle, 2023. [Online]. Available.</p></div>
-          <div><span>[5]</span><p>The Go Authors, <a href="https://go.dev/ref/spec" target="_blank" rel="noreferrer">“The Go Programming Language Specification,”</a> 2026. [Online]. Available.</p></div>
-          <div><span>[6]</span><p>Meta Platforms, Inc., <a href="https://react.dev/learn" target="_blank" rel="noreferrer">“React Learn,”</a> 2026. [Online]. Available.</p></div>
-        </div>
-      </div>
     </div>
   );
 }
