@@ -217,16 +217,14 @@ Unit [amazon-search.service](backend/amazon-search.service) menggunakan `Environ
 
 ## Referensi
 
-Format daftar pustaka menggunakan gaya IEEE.
+[1] E. Demaine, J. Ku, and J. Solomon, “Introduction to Algorithms,” MIT OpenCourseWare, 2020. [Online]. Available: [https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
 
-[1] T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein, *Introduction to Algorithms*, 3rd ed. Cambridge, MA, USA: MIT Press, 2009.
+[2] Wikipedia contributors, “Binary search,” Wikipedia, The Free Encyclopedia. [Online]. Available: [https://en.wikipedia.org/wiki/Binary_search](https://en.wikipedia.org/wiki/Binary_search)
 
-[2] D. E. Knuth, *The Art of Computer Programming, Volume 3: Sorting and Searching*, 2nd ed. Boston, MA, USA: Addison-Wesley, 1998.
+[3] Wikipedia contributors, “Merge sort,” Wikipedia, The Free Encyclopedia. [Online]. Available: [https://en.wikipedia.org/wiki/Merge_sort](https://en.wikipedia.org/wiki/Merge_sort)
 
-[3] A. Asaniczka, “Amazon Products Dataset 2023,” Kaggle, 2023. [Online]. Available: https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products
+[4] A. Asaniczka, “Amazon Products Dataset 2023,” Kaggle, 2023. [Online]. Available: [https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products](https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products)
 
-[4] The Go Authors, “The Go Programming Language Specification,” 2026. [Online]. Available: https://go.dev/ref/spec
+[5] The Go Authors, “The Go Programming Language Specification,” 2026. [Online]. Available: [https://go.dev/ref/spec](https://go.dev/ref/spec)
 
-[5] Meta Platforms, Inc., “React Documentation,” 2026. [Online]. Available: https://react.dev/
-
-[6] ThemeWagon, “Mantis Vue: Vue3 TypeScript Admin Dashboard,” 2026. [Online]. Available: https://preview.themewagon.com/Mantis-Vue/
+[6] Meta Platforms, Inc., “React Learn,” 2026. [Online]. Available: [https://react.dev/learn](https://react.dev/learn)

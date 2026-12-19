@@ -1501,6 +1501,19 @@ section.reveal.is-visible {
   overflow-wrap: anywhere;
 }
 
+.reference-list a {
+  color: var(--brand);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.reference-list a:hover {
+  color: var(--brand-hover);
+  text-decoration-thickness: 2px;
+}
+
 .trace-row-enter {
   animation: fadeInFast 0.32s ease-out both;
 }
