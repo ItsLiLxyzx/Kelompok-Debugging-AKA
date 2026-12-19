@@ -27,7 +27,7 @@ Implementasi **Binary Search versi Iteratif dan Rekursif** pada data produk Amaz
 ## Struktur Folder
 
 ```text
-amazon-binary-search-aka/
+Kelompok-Debugging-AKA/
 ├── backend/
 │   ├── main.go               # Entry point server HTTP (:8080) + auto-load & auto-sort
 │   ├── models/models.go      # Struct Product (skema Kaggle) & payload API
@@ -85,7 +85,7 @@ Jika `amazon_products.csv` belum ada di `data/`, aplikasi akan meminta pengguna 
 4. Aplikasi otomatis terbuka di `http://localhost:8080`.
 
 ### Opsi 2: Visual Studio Code
-1. Buka folder `amazon-binary-search-aka` di VS Code.
+1. Buka folder `Kelompok-Debugging-AKA` di VS Code.
 2. Tekan **`Ctrl + Shift + B`** untuk menjalankan task default **Build All (Full Stack)** (otomatis mem-build React `frontend/dist` lalu mengompilasi `backend/amazon-search.exe`).
 3. Jalankan `.\run.bat` atau task **Run Production Server**, lalu buka `http://localhost:8080`.
 
@@ -218,16 +218,16 @@ Unit [amazon-search.service](backend/amazon-search.service) menggunakan `Environ
 
 ## Referensi
 
-[1] E. Demaine, J. Ku, and J. Solomon, “Introduction to Algorithms,” MIT OpenCourseWare, 2020. [Online]. Available: [https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
+[1] E. Demaine, J. Ku, and J. Solomon, “Introduction to Algorithms,” MIT OpenCourseWare, 2020. [Online]. Tersedia: [https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/). [Diakses: 19 Desember 2026].
 
-[2] Wikipedia contributors, “Binary search,” Wikipedia, The Free Encyclopedia. [Online]. Available: [https://en.wikipedia.org/wiki/Binary_search](https://en.wikipedia.org/wiki/Binary_search)
+[2] Wikipedia contributors, “Binary search,” Wikipedia, The Free Encyclopedia. [Online]. Tersedia: [https://en.wikipedia.org/wiki/Binary_search](https://en.wikipedia.org/wiki/Binary_search). [Diakses: 19 Desember 2026].
 
-[3] Wikipedia contributors, “Merge sort,” Wikipedia, The Free Encyclopedia. [Online]. Available: [https://en.wikipedia.org/wiki/Merge_sort](https://en.wikipedia.org/wiki/Merge_sort)
+[3] Wikipedia contributors, “Merge sort,” Wikipedia, The Free Encyclopedia. [Online]. Tersedia: [https://en.wikipedia.org/wiki/Merge_sort](https://en.wikipedia.org/wiki/Merge_sort). [Diakses: 19 Desember 2026].
 
-[4] A. Asaniczka, “Amazon Products Dataset 2023,” Kaggle, 2023. [Online]. Available: [https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products](https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products)
+[4] A. Asaniczka, “Amazon Products Dataset 2023,” Kaggle, 2023. [Online]. Tersedia: [https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products](https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products). [Diakses: 19 Desember 2026].
 
-[5] The Go Authors, “The Go Programming Language Specification,” 2026. [Online]. Available: [https://go.dev/ref/spec](https://go.dev/ref/spec)
+[5] The Go Authors, “The Go Programming Language Specification,” 2026. [Online]. Tersedia: [https://go.dev/ref/spec](https://go.dev/ref/spec). [Diakses: 19 Desember 2026].
 
-[6] Meta Platforms, Inc., “React Learn,” 2026. [Online]. Available: [https://react.dev/learn](https://react.dev/learn)
+[6] Meta Platforms, Inc., “React Learn,” 2026. [Online]. Tersedia: [https://react.dev/learn](https://react.dev/learn). [Diakses: 19 Desember 2026].
 
-[7] ThemeWagon, “Mantis Vue: Vue3 TypeScript Admin Dashboard,” 2026. [Online]. Available: [https://mantisdashboard.com/vue/](https://mantisdashboard.com/vue/)
+[7] ThemeWagon, “Mantis Vue: Vue3 TypeScript Admin Dashboard,” 2026. [Online]. Tersedia: [https://mantisdashboard.com/vue/](https://mantisdashboard.com/vue/). [Diakses: 19 Desember 2026].
