@@ -1,0 +1,27 @@
+[Unit]
+Description=Amazon Binary Search AKA Backend
+After=network.target
+
+[Service]
+Type=simple
+User=amazon-search
+Group=amazon-search
+WorkingDirectory=/opt/amazon-search
+EnvironmentFile=/etc/amazon-search/amazon-search.env
+ExecStart=/opt/amazon-search/amazon-search
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+PrivateDevices=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6
+LockPersonality=true
+RestrictRealtime=true
+
+[Install]
+WantedBy=multi-user.target

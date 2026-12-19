@@ -1,0 +1,26 @@
+# Build output
+frontend/dist/
+frontend/node_modules/
+backend/amazon-search
+backend/amazon-search.exe
+backend/amazon-search-linux
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset
+data/*.csv
+backend/data/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
